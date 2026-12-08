@@ -1,0 +1,19 @@
+'use client'
+
+import { createGlobalStyle } from 'styled-components'
+
+export const GlobalStyle = createGlobalStyle`
+
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+  .container {
+   display: block;
+    margin: 0 auto;
+    max-width: 1024px;
+    width: 100%;
+  }
+`
