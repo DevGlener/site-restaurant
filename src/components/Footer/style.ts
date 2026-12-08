@@ -2,7 +2,7 @@ import { color, fonts } from '@/styles/Rules'
 import styled from 'styled-components'
 
 export const Container = styled.footer`
-  background-color: ${color.accentColor};
+  background-color: ${color.lightPink};
   height: 298px;
   padding: 40px;
   display: flex;
@@ -12,7 +12,7 @@ export const Container = styled.footer`
   text-align: center;
 
   p {
-    color: ${color.highlightText};
+    color: ${color.red};
     font-family: ${fonts.main};
     font-size: 10px;
   }
@@ -25,7 +25,7 @@ export const Container = styled.footer`
   }
 
   span {
-    background-color: ${color.highlightText};
+    background-color: ${color.red};
     padding: 10px;
     border-radius: 50%;
     display: flex;

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={Robotoo.variable}>
+    <html lang="pt" className={Robotoo.variable}>
       <body>
         <StyledComponentsRegistry>
           <GlobalStyle />

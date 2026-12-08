@@ -1,6 +1,7 @@
 export const color = {
-  accentColor: '#FFEBD9',
-  highlightText: '#E66767'
+  lightPink: '#FFEBD9',
+  red: '#E66767',
+  white: '#FFF'
 }
 
 export const fonts = {
