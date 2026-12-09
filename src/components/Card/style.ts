@@ -13,7 +13,7 @@ export const FirstOption = styled.div`
     height: auto;
   }
 
-  p {
+  .description {
     margin: 16px 0;
     color: ${color.red};
     font-family: ${fonts.main};
@@ -56,7 +56,7 @@ export const SecondOption = styled.div`
     font-family: ${fonts.main};
   }
 
-  p {
+  .description {
     font-family: ${fonts.main};
     color: ${color.white};
     margin-top: 8px;
@@ -84,7 +84,7 @@ export const ThirdOption = styled.div`
     flex-direction: column;
   }
 
-  p {
+  .description {
     margin: 16px 0;
     font-weight: 400;
   }

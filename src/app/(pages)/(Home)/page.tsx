@@ -1,8 +1,22 @@
+'use client'
+
 import Card from '@/components/Card'
 import { Container } from './style'
 import { FaStar } from 'react-icons/fa'
+import { useEffect } from 'react'
+import Tag from '@/components/Tag'
 
 export default function Home() {
+  useEffect(() => {
+    fetch('https://api-ebac.vercel.app/api/efood/restaurantes', {
+      method: 'GET'
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        console.log(data)
+      })
+  }, [])
+
   return (
     <Container className="container">
       <ul>
@@ -23,6 +37,10 @@ export default function Home() {
             frescos, sashimis deliciosos e pratos quentes irresistíveis. Entrega <br />
             rápida, embalagens cuidadosas e qualidade garantida. <br />
             Experimente o Japão sem sair do lar com nosso delivery!
+            <div className="tags">
+              <Tag>Destaque da Semana</Tag>
+              <Tag>Italiana</Tag>
+            </div>
           </Card>
         </li>
         <li>
