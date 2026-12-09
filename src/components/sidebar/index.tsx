@@ -1,8 +1,5 @@
-'use client'
-import style from './style.module.css'
+import { Container } from './style'
 
-function Sidebar() {
-  return <h1 className={style.sidebarleft}>Fincionou !!!</h1>
+export default function Sidebar() {
+  return <Container>ola meu conteudo sidebar</Container>
 }
-
-export default Sidebar

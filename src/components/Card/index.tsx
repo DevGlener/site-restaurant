@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { ReactNode } from 'react'
+
 import { Information, FirstOption, SecondOption, ThirdOption } from './style'
 import Button from '../Button'
 
@@ -59,7 +60,6 @@ const Card = ({ children, className, icon, info, notice, title, type, imageProps
         )}
         {title && <h2>{title}</h2>}
         {children && <p>{children}</p>}
-        <Button type="second-option">Adicionar ao carrinho - R$ 60,90</Button>
       </SecondOption>
     )
   }
@@ -75,9 +75,11 @@ const Card = ({ children, className, icon, info, notice, title, type, imageProps
             height={imageProps.height}
           />
         )}
-        {title && <h2>{title}</h2>}
-        {children && <p>{children}</p>}
-        {info && <span>{info}</span>}
+        <div className="content">
+          {title && <h2>{title}</h2>}
+          {children && <p>{children}</p>}
+          {info && <span>{info}</span>}
+        </div>
       </ThirdOption>
     )
   }

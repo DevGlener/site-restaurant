@@ -21,7 +21,6 @@ export const FirstOption = styled.div`
     font-weight: 400;
   }
 `
-
 export const Information = styled.div`
   width: 100%;
 
@@ -43,7 +42,6 @@ export const Information = styled.div`
     gap: 8px;
   }
 `
-
 export const SecondOption = styled.div`
   width: 320px;
   padding: 8px;
@@ -61,7 +59,7 @@ export const SecondOption = styled.div`
   p {
     font-family: ${fonts.main};
     color: ${color.white};
-    margin: 8px 0;
+    margin-top: 8px;
     font-size: 14px;
     line-height: 22px;
   }
@@ -73,5 +71,27 @@ export const SecondOption = styled.div`
   }
 `
 export const ThirdOption = styled.div`
-  width: 472px;
+  width: 1024px;
+  padding: 32px;
+  display: flex;
+  gap: 24px;
+  background-color: ${color.red};
+  color: ${color.white};
+  font-family: ${fonts.main};
+
+  .content {
+    display: flex;
+    flex-direction: column;
+  }
+
+  p {
+    margin: 16px 0;
+    font-weight: 400;
+  }
+
+  img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+  }
 `

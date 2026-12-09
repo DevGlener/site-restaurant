@@ -21,4 +21,16 @@ export const SecondOption = styled.button`
   cursor: pointer;
   border: none;
   width: 100%;
+  margin-top: 8px;
+`
+export const ThirdOption = styled.button`
+  background-color: ${color.lightPink};
+  padding: 4px 8px;
+  color: ${color.red};
+  font-weight: bold;
+  font-family: ${fonts.main};
+  cursor: pointer;
+  border: none;
+  margin-top: 8px;
+  display: inline-block;
 `
